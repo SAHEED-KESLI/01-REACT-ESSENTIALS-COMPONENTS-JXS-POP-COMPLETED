@@ -1,10 +1,18 @@
 function App() {
   return (
-    <>
-      <h1 className="text-3xl font-bold underline uppercase text-center mt-10">
-        REACT STARTER JSX
-      </h1>
-    </>
+    <div>
+      <header>
+        <img src="src/assets/react-core-concepts.png" alt="Stylized atom" />
+        <h1>React Essentials</h1>
+        <p>
+          Fundamental React concepts you will need for almost any app you are
+          going to build!
+        </p>
+      </header>
+      <main>
+        <h2>Time to get started!</h2>
+      </main>
+    </div>
   );
 }
 
